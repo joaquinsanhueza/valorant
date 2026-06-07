@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Tarreo Valorant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="form-container">
+        <div class="form-header">
+            <h1>TARREO VALORANT</h1>
+            <p>INGRESA TUS DATOS PARA LA BATALLA</p>
+        </div>
+        
+        <form action="#" method="POST">
+            <div class="input-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+            </div>
+
+            <div class="input-group">
+                <label for="riot">Riot ID (incluye #)</label>
+                <input type="text" id="riot" placeholder="Ej: TenZ#NA1" required>
+            </div>
+
+            <div class="input-group">
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" id="correo" placeholder="tu@correo.cl" required>
+            </div>
+
+            <div class="input-group-row">
+                <div class="input-group">
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" placeholder="18" min="17" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="rango">Rango Actual</label>
+                    <select name="rango_seleccionado" id="rango" required>
+                        <option value="" disabled selected>Selecciona tu rango...</option>
+                        <option value="hierro">Hierro -> Bronce</option>
+                        <option value="plata">Plata -> Oro</option>
+                        <option value="platino">Platino -> Diamante</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-val">CONFIRMAR INSCRIPCIÓN</button>
+        </form>
+    </main>
+</body>
+</html>
